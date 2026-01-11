@@ -1,0 +1,6 @@
+-- This file was protected using Luraph Obfuscator v14.5.2 [https://lura.ph/]
+
+return(function()local
+b,N,w,s,K,F,p,v,X,L,D,l,t,u=string.byte,string.sub,string.char,string.gsub,string.rep,setmetatable,pcall,typ
+e,tostring,assert,loadstring,unpack,string.pack,{};for e=0,255 do u[e]=w(e)end;local u=5 do local e=
+{52531,0x1B,0x4C,0x75,0x61,0x50}X(D);for y,w in next,e do local e={P(D,y%2==0:end
